@@ -109,6 +109,12 @@ python scripts/realworld_fs_test.py        # undelete on FAT32/exFAT/NTFS/ext4 (
 
 See [docs/ROADMAP.md](docs/ROADMAP.md) for what is planned and [CONTRIBUTING.md](CONTRIBUTING.md) to help; adding a new file type takes about 30 lines plus a test.
 
+## More free tools by the same author
+
+- [Photo Privacy Scrubber](https://github.com/Bhushansavande/photo-privacy-scrubber): remove GPS location and hidden metadata from photos, offline in the browser
+- [WhatsApp Chat Viewer](https://github.com/Bhushansavande/whatsapp-chat-viewer): search and analyse an exported chat privately
+- [Awesome Data Recovery](https://github.com/Bhushansavande/awesome-data-recovery): curated list of free recovery tools and guides
+
 ## Support
 
 If File Rescue got something back for you, a ⭐ helps other people find it. A bug report with the exact command and output is worth just as much.
